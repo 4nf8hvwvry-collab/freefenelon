@@ -31,7 +31,7 @@ La PEEP propose aux parents trois webinaires pour préparer sereinement l'orient
 - **jeudi 21 janvier 2027** : formulation des vœux et finalisation du dossier ;
 - **jeudi 27 mai 2027** : phase principale d'admission.
 
-Pour vous inscrire, utilisez le lien reçu de la [PEEP](https://www.peep.asso.fr) ou renseignez-vous auprès de l'association PEEP de votre lycée. Les places sont limitées : mieux vaut s'inscrire tôt.
+**[S'inscrire aux webinaires](https://canal.peep.asso.fr/3Anew/online/?p1=E8CEF51D-8117-41B0-BCA7-739EB1D3790D)** : les places sont limitées, mieux vaut s'inscrire tôt.
 
 ### Journées portes ouvertes des universités d'Île-de-France (2027)
 
@@ -58,6 +58,7 @@ Le **samedi 30 janvier 2027** est la date principale : la plupart des universit�
 
 - **1re** : [Épreuve anticipée de maths 2027 : guide complet](https://www.excellence-maths.fr/ressource/epreuve-anticipee-maths/) (Excellence Maths).
 - **Terminale** : [Les cahiers de calcul pour le lycée](https://colasbd.github.io/cdc-lycee/) : écrits collectivement par des professeurs de classes préparatoires et de lycée, ils proposent des calculs progressifs (échauffements, entraînements, approfondissements) pour s'entraîner en autonomie. Le cahier Terminale spécialité compte plus de 1 500 calculs. Il existe aussi des cahiers pour la Première et les maths expertes, ainsi qu'une version imprimée chez Dunod.
+- **Tous niveaux** : le [Kangourou des mathématiques](https://www2.mathkang.org/default.html) est un jeu-concours international qui réunit chaque année des millions d'élèves, de l'école au lycée (prochaine édition le jeudi 18 mars 2027). Son site propose gratuitement les sujets des années passées avec leurs solutions et des mini-tests de 5 questions corrigés : des problèmes ludiques qui font réfléchir plutôt qu'appliquer une recette, idéaux pour garder le goût des maths.
 - **Terminale, maths et physique-chimie** : [Kwyk](https://www.kwyk.fr/exercices/libres/bac/) propose des exercices en ligne autocorrigés, classés par chapitre, pour cibler les notions à revoir et s'entraîner régulièrement à son rythme.
 
 ## Physique-chimie {#physique-chimie}
