@@ -12,6 +12,7 @@ Ce site est né au lycée Fénelon, mais ses ressources **ne se limitent pas à 
   <a href="https://www.change.org/freefenelon">Signer la pétition</a>
   <a href="#signaler">Signaler un blocage</a>
   <a href="modeles-courriers.html">Modèles de courriers</a>
+  <a href="continuite-rattrapage.html">Rattrapage</a>
   <a href="#message">Message à partager</a>
   <a href="#ressources">Ressources</a>
   <a href="#harcelement">Harcèlement : 3018</a>
@@ -66,6 +67,7 @@ Ressources libres, à copier, modifier et partager sans restriction.
 - [Modèles de courriers au préfet de police et à la rectrice](modeles-courriers.html) : deux lettres prêtes à copier, personnaliser et envoyer pour demander une présence policière rassurante et pacifique dès l'arrivée des élèves et le rétablissement durable de l'accès au lycée.
 - [Arrêté du préfet de police : périmètre de 100 m autour de Fénelon du 16 au 20 novembre](arrete-prefet-police-2026-01603.html) : tout rassemblement non déclaré est interdit à moins de 100 m de Fénelon et de 14 autres lycées et universités parisiens pendant cette semaine ; résumé, raisons invoquées, sanctions et texte officiel. **L'arrêté a été suspendu par le tribunal administratif le 17 novembre 2026.**
 - [Rapport de l'inspection générale sur les lycées bloqués (novembre 2026)](rapport-igesr-lycees-bloques-2026-11.html) : à partir des témoignages des proviseurs de 141 lycées, l'IGÉSR décrit cinq à six semaines de cours perturbés, un risque de décrochage qui frappe d'abord les élèves les plus fragiles, une bascule vers la violence et des personnels épuisés ; première demande des proviseurs : une présence préventive des forces de l'ordre dès avant l'arrivée des élèves. Synthèse, recommandations et copie du rapport.
+- [Continuité et rattrapage : ressources pour les lycéens](continuite-rattrapage.html) : pour garder le rythme malgré les blocages. Vous y trouverez les webinaires Parcoursup de la PEEP, les journées portes ouvertes des universités franciliennes et des prépas, des ressources gratuites pour le bac de français, les maths, la physique-chimie et les SVT, et des cours de soutien en petits groupes à tarif réduit.
 - [Pourquoi il ne faut pas relativiser les heures de cours perdues](heures-de-cours-perdues.html) : selon une méta-analyse de 42 études (Nature Human Behaviour, 2023), les fermetures liées au Covid ont coûté un tiers d'année d'apprentissage, jamais rattrapé, surtout aux élèves défavorisés.
 - [Lycée Fénelon : courrier de la FCPE sur les blocus (11/10/2026)](courrier-fcpe-fenelon-2026-10-11.html) : les élus FCPE de Fénelon rappellent que manifester est un droit, mais que le blocus n'est pas une forme d'expression légitime : il entrave la liberté d'aller en cours, expose les élèves à des sanctions et peut devenir dangereux.
 - [Lycée Chaptal : déclaration commune FCPE et PEEP (08/11/2026)](declaration-fcpe-peep-chaptal-2026-11-08.html) : les deux associations de parents d'élèves de Chaptal appellent ensemble chacun à la raison et demandent que chaque élève puisse exercer librement son droit à l'éducation, sans pressions ni menaces, tout en reconnaissant la légitimité des revendications lycéennes.
