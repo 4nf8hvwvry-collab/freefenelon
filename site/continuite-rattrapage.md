@@ -23,15 +23,19 @@ Chaque jour de blocage, ce sont des heures de cours perdues. Pour aider nos enfa
 
 ## Orientation post-bac et Parcoursup {#orientation}
 
-### Webinaires Parcoursup de la PEEP
+### Webinaires et visios de la PEEP
 
-La PEEP propose aux parents trois webinaires pour préparer sereinement l'orientation post-bac, chacun à **19 h** :
+La PEEP propose aux parents une série de rendez-vous en ligne pour accompagner l'orientation, de la Seconde à la prépa :
 
-- **vendredi 11 décembre 2026** : présentation générale ;
-- **jeudi 21 janvier 2027** : formulation des vœux et finalisation du dossier ;
-- **jeudi 27 mai 2027** : phase principale d'admission.
+- **vendredi 11 décembre 2026, 18 h** : visio pour les **parents d'élèves de prépa** sur les concours (modalités d'inscription, conseils pratiques), animée par un parent du bureau de la PEEP Paris dont les enfants ont fait khâgne, ECG et MP dans trois établissements différents. L'invitation a été envoyée par mail aux parents de prépa.
+- **vendredi 11 décembre 2026, 19 h** : webinaire Parcoursup, présentation générale, avec Jérôme Teillard, inspecteur général (IGÉSR) chargé de Parcoursup. **Attention : les inscriptions ferment deux jours avant**, le mercredi 9 décembre.
+- **mercredi 13 janvier 2027, 19 h** : visio sur Parcoursup avec Olivier Jaoui, surtout pour les Terminales mais ouverte à tous.
+- **jeudi 21 janvier 2027, 19 h** : webinaire Parcoursup, formulation des vœux et finalisation du dossier.
+- **mercredi 3 mars 2027, 19 h** : visio avec Olivier Jaoui sur le choix des spécialités : pour les Secondes, quelle triplette choisir ? Pour les Premières, laquelle abandonner ?
+- **avril ou mai 2027** (date à préciser) : visio avec Olivier Jaoui sur la préparation du grand oral du bac.
+- **jeudi 27 mai 2027, 19 h** : webinaire Parcoursup, phase principale d'admission.
 
-**[S'inscrire aux webinaires](https://canal.peep.asso.fr/3Anew/online/?p1=E8CEF51D-8117-41B0-BCA7-739EB1D3790D)** : les places sont limitées, mieux vaut s'inscrire tôt.
+**[S'inscrire aux trois webinaires Parcoursup](https://canal.peep.asso.fr/3Anew/online/?p1=E8CEF51D-8117-41B0-BCA7-739EB1D3790D)** (11 décembre, 21 janvier, 27 mai) : les places sont limitées, mieux vaut s'inscrire tôt. Pour les autres visios, les modalités d'inscription sont communiquées par mail par la PEEP.
 
 ### Journées portes ouvertes des universités d'Île-de-France (2027)
 
@@ -87,7 +91,7 @@ Des parents ont mis en place, avec [Axonia](https://www.axonia.fr), un organisme
 | 8 élèves et plus | 10 € / heure |
 | Cours individuel à domicile | 30 € / heure (crédit d'impôt et CESU possibles) |
 
-Du soutien est possible notamment pour la Seconde et les maths de Terminale. Les groupes sont constitués selon les demandes.
+Les cours s'adressent aux élèves **de la Seconde à la prépa**. Les groupes sont constitués selon les demandes.
 
 **Autres formules annoncées par Axonia :**
 
